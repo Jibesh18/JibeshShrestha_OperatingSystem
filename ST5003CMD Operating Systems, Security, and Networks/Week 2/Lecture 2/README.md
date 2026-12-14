@@ -1,6 +1,5 @@
 # Operating Systems: Week 2, Lecture 2
 
-Beginner-friendly notes and practice files for **ST5003CMD Operating Systems, Security and Networks**. The topic is how to use basic Linux commands and how a C program turns into something a computer can run.
 
 ## What's in this folder
 
